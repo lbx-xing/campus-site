@@ -1,0 +1,326 @@
+/* 全站公共样式：四个页面共用本文件 */
+
+/* 清除浏览器默认内外边距，统一盒模型 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
+  font-size: 15px;
+  color: #333333;
+  background-color: #f4f6f9;
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+  color: #1f4e9c;
+}
+
+img {
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+/* 内容区固定 1000 像素，水平居中 */
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== 顶部导航 ===== */
+
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 3px solid #1f4e9c;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+}
+
+.brand-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f4e9c;
+  white-space: nowrap;
+}
+
+.main-nav ul {
+  display: flex;
+}
+
+.main-nav a {
+  display: block;
+  padding: 12px 18px;
+  font-size: 15px;
+  color: #1f4e9c;
+  border-radius: 4px;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background-color: #1f4e9c;
+  color: #ffffff;
+}
+
+/* ===== 首页轮播横幅 ===== */
+
+.banner {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+}
+
+.banner-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+.banner-track img {
+  width: 100%;
+  height: 360px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.banner-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.banner-dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+}
+
+.banner-dots span.on {
+  background-color: #d9a94a;
+}
+
+/* ===== 通用区块 ===== */
+
+.section {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 28px 32px;
+  margin-top: 28px;
+}
+
+.section-title {
+  font-size: 20px;
+  color: #1f4e9c;
+  border-left: 5px solid #d9a94a;
+  padding-left: 12px;
+  margin-bottom: 18px;
+}
+
+.section p {
+  margin-bottom: 14px;
+}
+
+.intro-grid {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.intro-grid img {
+  width: 420px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* 学校概览页：分段说明 */
+
+.about-block {
+  margin-bottom: 24px;
+}
+
+.about-block h3 {
+  font-size: 15px;
+  color: #1f4e9c;
+  margin-bottom: 10px;
+}
+
+.dept-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.dept-list li {
+  width: 300px;
+  background-color: #f4f6f9;
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+
+/* 活动页：图文混排 */
+
+.activity-item {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px dashed #dddddd;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-item img {
+  width: 380px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.activity-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.activity-date {
+  display: inline-block;
+  font-size: 13px;
+  color: #d9a94a;
+  margin-bottom: 8px;
+}
+
+.activity-item h3 {
+  font-size: 15px;
+  color: #1f4e9c;
+  margin-bottom: 8px;
+}
+
+/* 联系页：信息与表单 */
+
+.contact-wrap {
+  display: flex;
+  gap: 32px;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+}
+
+.contact-info p {
+  margin-bottom: 16px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 6px;
+  color: #1f4e9c;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-family: inherit;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  margin-bottom: 18px;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.btn-submit {
+  display: inline-block;
+  padding: 11px 32px;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: #1f4e9c;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #d9a94a;
+}
+
+.form-tip {
+  font-size: 13px;
+  color: #666666;
+  margin-top: 10px;
+}
+
+/* ===== 页脚 ===== */
+
+.site-footer {
+  margin-top: 40px;
+  padding: 22px 0;
+  background-color: #1f4e9c;
+  color: #ffffff;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ===== 返回顶部按钮 ===== */
+
+.back-top {
+  position: fixed;
+  right: 30px;
+  bottom: 40px;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1f4e9c;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+}
+
+.back-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-top:hover {
+  background-color: #d9a94a;
+}
